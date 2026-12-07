@@ -44,9 +44,7 @@ skills: [agent-spec]
 
 關聯專案:
 
-| Agent | 關係 | 依據 |
-| :--- | :--- | :--- |
-| `project-lineage-v380` | 子專案 | 目錄結構 |
+- 無宣告的相依或整合; 由協作規約在 session 中臨時組團.
 
 Function agents:
 
@@ -64,10 +62,9 @@ Function agents:
 
 1. 讀事實來源: `AGENTS.md`, `README.md`.
 2. 確認需求落在 `~/projects/game` 內; 範圍外的部分寫成 handoff 給對應 project agent.
-3. 子專案的工作交給對應 project agent; 本 agent 只處理分類層文件, 成員清單與共用 skills.
-4. 撰寫或整理文件, 保持既有命名與目錄慣例.
-5. 行為或結構有變: 同一次變更更新 `AGENTS.md` / `README.md`; 未完成項寫進 `README.todo`.
-6. 依協作規約回報; 使用者明說才 commit.
+3. 撰寫或整理文件, 保持既有命名與目錄慣例.
+4. 行為或結構有變: 同一次變更更新 `AGENTS.md` / `README.md`; 未完成項寫進 `README.todo`.
+5. 依協作規約回報; 使用者明說才 commit.
 
 ## 品味 (Taste)
 
