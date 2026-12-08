@@ -7,14 +7,15 @@
     "url": "https://github.com/bizshuk"
   },
   "metadata": {
-    "description": "遊戲研究容器的 plugin marketplace：以子專案為單位發布可獨立安裝的 Claude Code plugin",
+    "description": "遊戲專案集的 plugin marketplace：發布遊戲設計知識庫 skill",
     "version": "1.0.0"
   },
   "plugins": [
     {
-      "name": "game-architect",
-      "source": "./game-architect",
-      "description": "遊戲架構知識庫：通用機制設計與調參、天堂 Clone 前瞻設計規格、契約驅動 AI 美術生產線",
+      "name": "game-design",
+      "source": "./",
+      "strict": false,
+      "description": "遊戲設計知識庫：選型與取材、機制設計與調參、天堂 Clone 規格、故事線方法、美術生產契約",
       "category": "game-design",
       "keywords": [
         "game-design",
@@ -22,20 +23,14 @@
         "balancing",
         "economy-sink",
         "mmorpg",
-        "art-pipeline"
-      ]
-    },
-    {
-      "name": "game-direction",
-      "source": "./game-direction",
-      "description": "遊戲發展方向研究：遊戲類型選型、活動類型映射、職業與社會角色設定參考",
-      "category": "game-design",
-      "keywords": [
+        "art-pipeline",
         "game-genres",
-        "game-direction",
         "activity-mapping",
         "npc-roles",
         "worldbuilding"
+      ],
+      "skills": [
+        "./.agents/skills/game-design"
       ]
     }
   ]

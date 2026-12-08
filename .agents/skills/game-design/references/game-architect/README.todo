@@ -1,0 +1,17 @@
+# TODO
+
+本檔只記錄`文件`或`外部實作 repo`的待辦；runtime implementation 不得放進本目錄
+（限制見 `AGENTS.md` §專案定位）。
+
+## 通用機制指南 (mechanisms/)
+
+以 `mechanisms/README.md` 的 Backlog 節為單一來源，此處只鏡射未完成項：
+
+- [ ] 房屋/家園系統 (Housing)：個人宅邸、家具、鄰里社區
+- [ ] 變身/職業轉職系統 (Transformation & Class Change)：build 多樣性
+
+## 正向個案 (lineage/)
+
+- [ ] `Message bus` 具體產品與語言尚未選定（`AGENTS.md` §設計中的 Runtime 邊界）
+
+## Archive
